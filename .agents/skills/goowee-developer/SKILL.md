@@ -20,10 +20,9 @@ tags:
 ## When to use this skill
 Use this skill when the task involves:
 - Initializing or modifying a Goowee application
-- Designing UI in controllers with Goowee Elements (ContentTable, ContentForm, etc.)
-- Implementing business logic with GORM / Grails services
+- Designing UI in Grails Controllers with Goowee Elements (ContentTable, ContentForm, etc.)
+- Implementing business logic in Grails Services (using Grails Data (GORM), Web Services calls or SQL queries with direct Connection Sources)
 - Configuring security (Spring Security / roles / permissions)
-- Customizing application UI or behavior
 
 ---
 
