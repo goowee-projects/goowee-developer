@@ -3,7 +3,7 @@
 - [ ] If the project is not a Grails project, stop here.
 - [ ] Configure the IDE to use Java 21 for both the project and Gradle.
 - [ ] Verify that the following dependency is present in `build.gradle`: `implementation "org.apache.grails:grails-core"`. If it is missing, tell the user this is not a Grails project and stop here.
-- [ ] Add the following dependency to `build.gradle`: `implementation "org.goowee:goowee-core:2.0.0-RC2"`.
+- [ ] Add the following dependency to `build.gradle`: `implementation "org.goowee:goowee-core:2.0.0-RC4"`.
 - [ ] If you cannot create a Goowee project stop here.
 - [ ] Copy the assets `.gitattributes` and `.editorconfig` to the project root directory
 - [ ] Replace `BootStrap.groovy` with the `BootSatrp.groovy` asset and create the `TenantInstallService` and `TenantDevInstallService` both with an `install()` method.
