@@ -2,7 +2,7 @@
 Develop Goowee applications with AI
 
 
-1. Create a new Grails project (select at least `Java 21` and `Grails 8.0.0`): https://start.grails.org/
+1. Create a new Grails project (select at least `Java 21` and `Grails 9.0.0`): https://start.grails.org/
 2. Copy the `.agents` folder to the project root
 3. Open the project in your coding agent and start with a prompt such as: `Build a Goowee bookstore application for Books and Authors`.
 
@@ -17,7 +17,7 @@ Initialize Goowee
 ### Domain Classes
 This will create the corresponding service as well.
 ```aiignore
-Create the domain class Publisher. 
+Create the domain class Publisher.
 ```
 
 ### Controllers
