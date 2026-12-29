@@ -33,6 +33,9 @@ Use this skill when the task involves:
 ## Run the application
 - [ ] After creating the application follow the `run` reference.
 
+## Tenant and application properties
+- [ ] Follow the `i18n` reference.
+
 ## Features
 - [ ] Follow the `features` reference.
 - [ ] IMPORTANT: Verify with the Compliance Checklist and correct if needed
@@ -61,7 +64,7 @@ To create a CRUD, create the following:
 
 ### Contents
 - [ ] Follow the `contents` reference.
-- [ ] Follow the `i18n` reference when adding or changing translated text.
+- [ ] Follow the `i18n` reference.
 - [ ] IMPORTANT: Verify with the Compliance Checklist and correct if needed
 
 ### Components
